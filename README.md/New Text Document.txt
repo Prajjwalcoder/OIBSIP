@@ -1,0 +1,35 @@
+# Online Reservation System
+
+## Project Description
+This is a Java Swing based Online Reservation System developed using Java, Swing, JDBC and MySQL Database.
+
+## Features
+- User Login
+- Ticket Reservation
+- Ticket Cancellation
+- PNR Generation
+- Passenger Details
+- Database Connectivity
+- User Friendly Interface
+
+## Technologies Used
+- Java
+- Java Swing
+- JDBC
+- MySQL
+- IntelliJ IDEA
+
+## Database
+MySQL Database is used to store reservation details.
+
+## Project Structure
+- src/
+- Screenshots/
+- pom.xml
+- reservation.db
+
+## Author
+Prajwalcoder
+
+## Internship
+Oasis Infobyte (OIBSIP)
